@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-14T12:00:10+00:00",
+ "generado": "2026-12-21T03:17:24+00:00",
  "fuente": "wzstats.gg",
- "actualizado_fuente": "2026-12-07T10:37:35.250Z",
+ "actualizado_fuente": "2026-12-18T09:55:52.750Z",
  "modos": {
-  "blackOpsRoyale": {
+  "mw4": {
    "nombre": "Battle Royale",
    "armas": [
     {
-     "id": "m15-mod-0",
-     "nombre": "M15 MOD 0",
+     "id": "axion-mw4",
+     "nombre": "AXION",
      "tipo": "AR",
      "tipo_full": "Assault Rifle",
      "categoria": "Long range",
@@ -17,126 +17,30 @@
      "pick_rate": null,
      "accesorios": [
       {
-       "slot": "firemods",
-       "nombre": "HIGH-VELOCITY AMMO"
-      },
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
        "slot": "optic",
-       "nombre": "3X OPTIC"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      }
-     ]
-    },
-    {
-     "id": "rev-46",
-     "nombre": "REV-46",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      },
-      {
-       "slot": "stock",
-       "nombre": "FLIP STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "MINI REFLEX 01"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
+       "nombre": "LOCUS PX3 CANTED"
       },
       {
        "slot": "muzzle",
-       "nombre": "SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "kogot-7",
-     "nombre": "KOGOT-7",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "firemods",
-       "nombre": "RAPID FIRE"
+       "nombre": "FSS IS300"
       },
-      {
-       "slot": "stock",
-       "nombre": "MOBILITY STOCK"
-      },
-      {
-       "slot": "rearGrip",
-       "nombre": "SPRINT TO FIRE GRIP"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "laser",
-       "nombre": "STEADY AIM LASER"
-      }
-     ]
-    },
-    {
-     "id": "ak-27",
-     "nombre": "AK-27",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
       {
        "slot": "barrel",
-       "nombre": "MID RANGE BARREL"
-      },
-      {
-       "slot": "optic",
-       "nombre": "2X OPTIC"
+       "nombre": "CRONEN DC-FORGE 40"
       },
       {
        "slot": "underbarrel",
-       "nombre": "Mobile Recoil Foregrip"
+       "nombre": "FSS TAC90 GRIP"
       },
       {
        "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "SUPPRESSOR"
+       "nombre": "40 ROUND MAG"
       }
      ]
     },
     {
-     "id": "ryden-45k",
-     "nombre": "RYDEN 45K",
+     "id": "iso-nightshade-mw4",
+     "nombre": "ISO NIGHTSHADE",
      "tipo": "SMG",
      "tipo_full": "SMG",
      "categoria": "Close range",
@@ -145,30 +49,30 @@
      "pick_rate": null,
      "accesorios": [
       {
-       "slot": "firemods",
-       "nombre": "RAPID FIRE"
+       "slot": "muzzle",
+       "nombre": "XRK HERDER 40"
       },
       {
-       "slot": "stock",
-       "nombre": "MOBILITY STOCK"
+       "slot": "barrel",
+       "nombre": "RT OUTRIDE-X 8\""
       },
       {
-       "slot": "rearGrip",
-       "nombre": "SPRINT TO FIRE GRIP"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
+       "slot": "underbarrel",
+       "nombre": "FSS TAC90 GRIP"
       },
       {
        "slot": "laser",
-       "nombre": "STEADY AIM LASER"
+       "nombre": "XRK CLUTCH-LS"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "50 ROUND DRUM MAG"
       }
      ]
     },
     {
-     "id": "maddox-rfb",
-     "nombre": "MADDOX RFB",
+     "id": "cronen-osprey-mw4",
+     "nombre": "CRONEN OSPREY",
      "tipo": "AR",
      "tipo_full": "Assault Rifle",
      "categoria": "Long range",
@@ -177,94 +81,62 @@
      "pick_rate": null,
      "accesorios": [
       {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "firemods",
-       "nombre": "HIGH-VELOCITY AMMO"
-      },
-      {
-       "slot": "optic",
-       "nombre": "3X OPTIC"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
+       "slot": "muzzle",
+       "nombre": "XRK Mil-Tac Suppressor"
       },
       {
        "slot": "barrel",
-       "nombre": "LONG BARREL"
+       "nombre": "IO-556 Tac 18\""
+      },
+      {
+       "slot": "underbarrel",
+       "nombre": "FSS Tac90 Grip"
+      },
+      {
+       "slot": "stock",
+       "nombre": "Fade Tac 9L"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "60 Round Mag"
       }
      ]
     },
     {
-     "id": "carbon-57",
-     "nombre": "CARBON 57",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "2X OPTIC"
-      },
-      {
-       "slot": "rearGrip",
-       "nombre": "ACCURACY GRIP"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "MID RANGE BARREL"
-      }
-     ]
-    },
-    {
-     "id": "mk78",
-     "nombre": "MK.78",
-     "tipo": "LMG",
-     "tipo_full": "LMG",
+     "id": "m4-mw4",
+     "nombre": "M4",
+     "tipo": "AR",
+     "tipo_full": "Assault Rifle",
      "categoria": "Long range",
      "tier": "META",
      "nueva": false,
      "pick_rate": null,
      "accesorios": [
       {
-       "slot": "firemods",
-       "nombre": "HIGH-VELOCITY AMMO"
-      },
-      {
-       "slot": "underbarrel",
-       "nombre": "RECOIL CONTROL FOREGRIP"
-      },
-      {
        "slot": "optic",
-       "nombre": "3X OPTIC"
+       "nombre": "LOCUS PX3 CANTED"
       },
       {
        "slot": "muzzle",
-       "nombre": "COMPENSATOR"
+       "nombre": "FSS IS300"
       },
       {
        "slot": "barrel",
-       "nombre": "LONG BARREL"
+       "nombre": "16\" HIGHMARK BARREL"
+      },
+      {
+       "slot": "stock",
+       "nombre": "PF1 FIXED STOCK"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "60 ROUND DRUM"
       }
      ]
     },
     {
-     "id": "vs-recon",
-     "nombre": "VS RECON",
+     "id": "mosin-nagant-mw4",
+     "nombre": "MOSIN-NAGANT",
      "tipo": "Sniper",
      "tipo_full": "Sniper",
      "categoria": "Sniper",
@@ -273,980 +145,30 @@
      "pick_rate": null,
      "accesorios": [
       {
-       "slot": "firemods",
-       "nombre": "RAPID FIRE"
+       "slot": "optic",
+       "nombre": "SCHLAGER 7X"
       },
       {
        "slot": "muzzle",
-       "nombre": "MUZZLE BRAKE"
-      },
-      {
-       "slot": "underbarrel",
-       "nombre": "STEADY SWAY HANDGUARD"
-      },
-      {
-       "slot": "stock",
-       "nombre": "FLINCH RESIST PAD"
+       "nombre": "FTAC SILENT RECON"
       },
       {
        "slot": "barrel",
-       "nombre": "Bullet Velocity Barrel"
-      }
-     ]
-    },
-    {
-     "id": "razor-9mm",
-     "nombre": "RAZOR 9MM",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      },
-      {
-       "slot": "stock",
-       "nombre": "ADS MOVEMENT PAD"
-      },
-      {
-       "slot": "optic",
-       "nombre": "MINI REFLEX 03"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "ds20-mirage",
-     "nombre": "DS20 MIRAGE",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "barrel",
-       "nombre": "MID RANGE BARREL"
-      },
-      {
-       "slot": "stock",
-       "nombre": "ADS MOVEMENT STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "TARGET FINDER"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "dravec-45",
-     "nombre": "DRAVEC 45",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "optic",
-       "nombre": "REFLEX 04"
+       "nombre": "MOSIN K025 BARREL"
       },
       {
        "slot": "laser",
-       "nombre": "MOBILE RANGE LASER+"
+       "nombre": "XRK CLUTCH-LS"
       },
       {
-       "slot": "firemods",
-       "nombre": "HIGH-VELOCITY AMMO"
-      },
-      {
-       "slot": "rearGrip",
-       "nombre": "QUICKDRAW GRIP"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "COMPENSATOR"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "stock",
-       "nombre": "MOBILITY STOCK"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
+       "slot": "ammunition",
+       "nombre": "7.62X54MMR HIGH VELOCITY"
       }
      ]
     },
     {
-     "id": "peacekeeper-mk1",
-     "nombre": "PEACEKEEPER MK1",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "underbarrel",
-       "nombre": "MOBILE RECOIL FOREGRIP"
-      },
-      {
-       "slot": "optic",
-       "nombre": "MILLIMETER SCANNER"
-      },
-      {
-       "slot": "stock",
-       "nombre": "ADS MOVEMENT STOCK"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "FIREPOWER SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "egrt-17",
-     "nombre": "EGRT-17",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "muzzle",
-       "nombre": "COMPENSATOR"
-      },
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "DUAL ZOOM SCOPE"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      }
-     ]
-    },
-    {
-     "id": "mxr-17",
-     "nombre": "MXR-17",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "stock",
-       "nombre": "ADS MOVEMENT STOCK"
-      },
-      {
-       "slot": "underbarrel",
-       "nombre": "MOBILE RECOIL FOREGRIP"
-      },
-      {
-       "slot": "optic",
-       "nombre": "2X OPTIC"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "FIREPOWER SUPPRESSOR"
-      }
-     ]
-    }
-   ]
-  },
-  "rankedResurgence": {
-   "nombre": "Resurgence Ranked",
-   "armas": [
-    {
-     "id": "voyak-kt-3",
-     "nombre": "VOYAK KT-3",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "firemods",
-       "nombre": "HIGH-VELOCITY AMMO"
-      },
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "3X OPTIC"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      }
-     ]
-    },
-    {
-     "id": "ds20-mirage",
-     "nombre": "DS20 MIRAGE",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "barrel",
-       "nombre": "MID RANGE BARREL"
-      },
-      {
-       "slot": "stock",
-       "nombre": "ADS MOVEMENT STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "TARGET FINDER"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "rev-46",
-     "nombre": "REV-46",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      },
-      {
-       "slot": "stock",
-       "nombre": "FLIP STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "MINI REFLEX 01"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "ryden-45k",
-     "nombre": "RYDEN 45K",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "firemods",
-       "nombre": "RAPID FIRE"
-      },
-      {
-       "slot": "stock",
-       "nombre": "MOBILITY STOCK"
-      },
-      {
-       "slot": "rearGrip",
-       "nombre": "SPRINT TO FIRE GRIP"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "laser",
-       "nombre": "STEADY AIM LASER"
-      }
-     ]
-    },
-    {
-     "id": "mk35-isr",
-     "nombre": "MK35 ISR",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "firemods",
-       "nombre": "HIGH-VELOCITY AMMO"
-      },
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "VARIABLE ZOOM SCOPE 01"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      }
-     ]
-    },
-    {
-     "id": "sturmwolf-45",
-     "nombre": "STURMWOLF 45",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "rearGrip",
-       "nombre": "ACCURACY GRIP"
-      },
-      {
-       "slot": "optic",
-       "nombre": "2X OPTIC"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "MID RANGE BARREL"
-      }
-     ]
-    },
-    {
-     "id": "peacekeeper-mk1",
-     "nombre": "PEACEKEEPER MK1",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "underbarrel",
-       "nombre": "MOBILE RECOIL FOREGRIP"
-      },
-      {
-       "slot": "optic",
-       "nombre": "MILLIMETER SCANNER"
-      },
-      {
-       "slot": "stock",
-       "nombre": "ADS MOVEMENT STOCK"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "FIREPOWER SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "carbon-57",
-     "nombre": "CARBON 57",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "2X OPTIC"
-      },
-      {
-       "slot": "rearGrip",
-       "nombre": "ACCURACY GRIP"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "MID RANGE BARREL"
-      }
-     ]
-    },
-    {
-     "id": "m15-mod-0",
-     "nombre": "M15 MOD 0",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "firemods",
-       "nombre": "HIGH-VELOCITY AMMO"
-      },
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "3X OPTIC"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      }
-     ]
-    },
-    {
-     "id": "vst",
-     "nombre": "VST",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      },
-      {
-       "slot": "stock",
-       "nombre": "ADS MOVEMENT PAD"
-      },
-      {
-       "slot": "optic",
-       "nombre": "ELO"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "9X19 EXTENDED MAG II"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "kogot-7",
-     "nombre": "KOGOT-7",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "firemods",
-       "nombre": "RAPID FIRE"
-      },
-      {
-       "slot": "stock",
-       "nombre": "MOBILITY STOCK"
-      },
-      {
-       "slot": "rearGrip",
-       "nombre": "SPRINT TO FIRE GRIP"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "laser",
-       "nombre": "STEADY AIM LASER"
-      }
-     ]
-    },
-    {
-     "id": "ak-27",
-     "nombre": "AK-27",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "barrel",
-       "nombre": "MID RANGE BARREL"
-      },
-      {
-       "slot": "optic",
-       "nombre": "2X OPTIC"
-      },
-      {
-       "slot": "underbarrel",
-       "nombre": "Mobile Recoil Foregrip"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "egrt-17",
-     "nombre": "EGRT-17",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "muzzle",
-       "nombre": "COMPENSATOR"
-      },
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "DUAL ZOOM SCOPE"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      }
-     ]
-    },
-    {
-     "id": "maddox-rfb",
-     "nombre": "MADDOX RFB",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "firemods",
-       "nombre": "HIGH-VELOCITY AMMO"
-      },
-      {
-       "slot": "optic",
-       "nombre": "3X OPTIC"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      }
-     ]
-    },
-    {
-     "id": "mxr-17",
-     "nombre": "MXR-17",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "stock",
-       "nombre": "ADS MOVEMENT STOCK"
-      },
-      {
-       "slot": "underbarrel",
-       "nombre": "MOBILE RECOIL FOREGRIP"
-      },
-      {
-       "slot": "optic",
-       "nombre": "2X OPTIC"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "FIREPOWER SUPPRESSOR"
-      }
-     ]
-    }
-   ]
-  },
-  "ironGauntlet": {
-   "nombre": "Iron Gauntlet",
-   "armas": [
-    {
-     "id": "m15-mod-0",
-     "nombre": "M15 MOD 0",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "firemods",
-       "nombre": "HIGH-VELOCITY AMMO"
-      },
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "3X OPTIC"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      }
-     ]
-    },
-    {
-     "id": "rev-46",
-     "nombre": "REV-46",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      },
-      {
-       "slot": "stock",
-       "nombre": "FLIP STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "MINI REFLEX 01"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "kogot-7",
-     "nombre": "KOGOT-7",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "firemods",
-       "nombre": "RAPID FIRE"
-      },
-      {
-       "slot": "stock",
-       "nombre": "MOBILITY STOCK"
-      },
-      {
-       "slot": "rearGrip",
-       "nombre": "SPRINT TO FIRE GRIP"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "laser",
-       "nombre": "STEADY AIM LASER"
-      }
-     ]
-    },
-    {
-     "id": "ak-27",
-     "nombre": "AK-27",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "barrel",
-       "nombre": "MID RANGE BARREL"
-      },
-      {
-       "slot": "optic",
-       "nombre": "2X OPTIC"
-      },
-      {
-       "slot": "underbarrel",
-       "nombre": "Mobile Recoil Foregrip"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "ryden-45k",
-     "nombre": "RYDEN 45K",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "firemods",
-       "nombre": "RAPID FIRE"
-      },
-      {
-       "slot": "stock",
-       "nombre": "MOBILITY STOCK"
-      },
-      {
-       "slot": "rearGrip",
-       "nombre": "SPRINT TO FIRE GRIP"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "laser",
-       "nombre": "STEADY AIM LASER"
-      }
-     ]
-    },
-    {
-     "id": "maddox-rfb",
-     "nombre": "MADDOX RFB",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "firemods",
-       "nombre": "HIGH-VELOCITY AMMO"
-      },
-      {
-       "slot": "optic",
-       "nombre": "3X OPTIC"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      }
-     ]
-    },
-    {
-     "id": "carbon-57",
-     "nombre": "CARBON 57",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "2X OPTIC"
-      },
-      {
-       "slot": "rearGrip",
-       "nombre": "ACCURACY GRIP"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "MID RANGE BARREL"
-      }
-     ]
-    },
-    {
-     "id": "mk78",
-     "nombre": "MK.78",
-     "tipo": "LMG",
-     "tipo_full": "LMG",
-     "categoria": "Long range",
-     "tier": "META",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "firemods",
-       "nombre": "HIGH-VELOCITY AMMO"
-      },
-      {
-       "slot": "underbarrel",
-       "nombre": "RECOIL CONTROL FOREGRIP"
-      },
-      {
-       "slot": "optic",
-       "nombre": "3X OPTIC"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "COMPENSATOR"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      }
-     ]
-    },
-    {
-     "id": "vs-recon",
-     "nombre": "VS RECON",
+     "id": "kg-7-vulcan-mw4",
+     "nombre": "KG-7 VULCAN",
      "tipo": "Sniper",
      "tipo_full": "Sniper",
      "categoria": "Sniper",
@@ -1255,138 +177,130 @@
      "pick_rate": null,
      "accesorios": [
       {
-       "slot": "firemods",
-       "nombre": "RAPID FIRE"
+       "slot": "muzzle",
+       "nombre": "GAUGE-12 MONO"
       },
       {
+       "slot": "barrel",
+       "nombre": "HAEBANG RMT762 29\""
+      },
+      {
+       "slot": "stock",
+       "nombre": "TT G76-RP STOCK"
+      },
+      {
+       "slot": "ammunition",
+       "nombre": "7.62X54MMR HIGH VELOCITY"
+      },
+      {
+       "slot": "bolt",
+       "nombre": "KT76 LIGHT BOLT"
+      }
+     ]
+    },
+    {
+     "id": "vel-46-mw4",
+     "nombre": "VEL 46",
+     "tipo": "SMG",
+     "tipo_full": "SMG",
+     "categoria": "Close range",
+     "tier": "A",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
        "slot": "muzzle",
-       "nombre": "MUZZLE BRAKE"
+       "nombre": "TA LIGHTNING R3M"
       },
       {
        "slot": "underbarrel",
-       "nombre": "STEADY SWAY HANDGUARD"
-      },
-      {
-       "slot": "stock",
-       "nombre": "FLINCH RESIST PAD"
-      },
-      {
-       "slot": "barrel",
-       "nombre": "Bullet Velocity Barrel"
-      }
-     ]
-    },
-    {
-     "id": "razor-9mm",
-     "nombre": "RAZOR 9MM",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "barrel",
-       "nombre": "LONG BARREL"
-      },
-      {
-       "slot": "stock",
-       "nombre": "ADS MOVEMENT PAD"
-      },
-      {
-       "slot": "optic",
-       "nombre": "MINI REFLEX 03"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "ds20-mirage",
-     "nombre": "DS20 MIRAGE",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "barrel",
-       "nombre": "MID RANGE BARREL"
-      },
-      {
-       "slot": "stock",
-       "nombre": "ADS MOVEMENT STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "TARGET FINDER"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "muzzle",
-       "nombre": "SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "dravec-45",
-     "nombre": "DRAVEC 45",
-     "tipo": "SMG",
-     "tipo_full": "SMG",
-     "categoria": "Close range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "optic",
-       "nombre": "REFLEX 04"
+       "nombre": "FSS TAC90 GRIP"
       },
       {
        "slot": "laser",
-       "nombre": "MOBILE RANGE LASER+"
+       "nombre": "XRK CLUTCH-LS"
       },
       {
-       "slot": "firemods",
-       "nombre": "HIGH-VELOCITY AMMO"
+       "slot": "stock",
+       "nombre": "EXP U-TURN STOCK"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "60 ROUND DRUM"
+      }
+     ]
+    },
+    {
+     "id": "hyeon-burst-mw4",
+     "nombre": "HYEON BURST",
+     "tipo": "AR",
+     "tipo_full": "Assault Rifle",
+     "categoria": "Long range",
+     "tier": "A",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "optic",
+       "nombre": "CRONEN R808"
+      },
+      {
+       "slot": "muzzle",
+       "nombre": "FSS IS300"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "MUGI SEUNGRI-OP 609MM"
       },
       {
        "slot": "rearGrip",
-       "nombre": "QUICKDRAW GRIP"
+       "nombre": "HYN-MEIPEUL"
+      },
+      {
+       "slot": "ammunition",
+       "nombre": "6.8X43MM HIGH VELOCITY"
+      },
+      {
+       "slot": "apex",
+       "nombre": "HYEON HYPERBURST"
+      }
+     ]
+    },
+    {
+     "id": "kastov-762-mw4",
+     "nombre": "KASTOV 762",
+     "tipo": "AR",
+     "tipo_full": "Assault Rifle",
+     "categoria": "Long range",
+     "tier": "A",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "optic",
+       "nombre": "LOCUS PX3 CANTED"
       },
       {
        "slot": "muzzle",
-       "nombre": "COMPENSATOR"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
-      },
-      {
-       "slot": "stock",
-       "nombre": "MOBILITY STOCK"
+       "nombre": "GAUGE-12 MONO"
       },
       {
        "slot": "barrel",
-       "nombre": "LONG BARREL"
+       "nombre": "HAEBANG MT-414MM"
+      },
+      {
+       "slot": "stock",
+       "nombre": "HANBIT BLITZ V.9"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "45 ROUND MAG 7.62"
       }
      ]
     },
     {
-     "id": "peacekeeper-mk1",
-     "nombre": "PEACEKEEPER MK1",
+     "id": "patriot-xmr-mw4",
+     "nombre": "PATRIOT XMR",
      "tipo": "AR",
      "tipo_full": "Assault Rifle",
      "categoria": "Long range",
@@ -1395,62 +309,62 @@
      "pick_rate": null,
      "accesorios": [
       {
-       "slot": "underbarrel",
-       "nombre": "MOBILE RECOIL FOREGRIP"
-      },
-      {
        "slot": "optic",
-       "nombre": "MILLIMETER SCANNER"
-      },
-      {
-       "slot": "stock",
-       "nombre": "ADS MOVEMENT STOCK"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
+       "nombre": "CRONEN R808"
       },
       {
        "slot": "muzzle",
-       "nombre": "FIREPOWER SUPPRESSOR"
-      }
-     ]
-    },
-    {
-     "id": "egrt-17",
-     "nombre": "EGRT-17",
-     "tipo": "AR",
-     "tipo_full": "Assault Rifle",
-     "categoria": "Long range",
-     "tier": "A",
-     "nueva": false,
-     "pick_rate": null,
-     "accesorios": [
-      {
-       "slot": "muzzle",
-       "nombre": "COMPENSATOR"
-      },
-      {
-       "slot": "stock",
-       "nombre": "CONTROL STOCK"
-      },
-      {
-       "slot": "optic",
-       "nombre": "DUAL ZOOM SCOPE"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG II"
+       "nombre": "EXP UNDERTOW GEN. 2"
       },
       {
        "slot": "barrel",
-       "nombre": "LONG BARREL"
+       "nombre": "SO 898F 19\""
+      },
+      {
+       "slot": "stock",
+       "nombre": "HANBIT B56T-L9"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "50 ROUND DRUM MAG"
       }
      ]
     },
     {
-     "id": "mxr-17",
-     "nombre": "MXR-17",
+     "id": "csg-35-mw4",
+     "nombre": "CSG-35",
+     "tipo": "SMG",
+     "tipo_full": "SMG",
+     "categoria": "Close range",
+     "tier": "A",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "muzzle",
+       "nombre": "EXP Forage-Hvy"
+      },
+      {
+       "slot": "underbarrel",
+       "nombre": "CQC Stop"
+      },
+      {
+       "slot": "laser",
+       "nombre": "SA Laz-500"
+      },
+      {
+       "slot": "stock",
+       "nombre": "XRK Slight Stock"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "40 Round Mag"
+      }
+     ]
+    },
+    {
+     "id": "oden-mw4",
+     "nombre": "ODEN",
      "tipo": "AR",
      "tipo_full": "Assault Rifle",
      "categoria": "Long range",
@@ -1459,28 +373,483 @@
      "pick_rate": null,
      "accesorios": [
       {
-       "slot": "stock",
-       "nombre": "ADS MOVEMENT STOCK"
-      },
-      {
-       "slot": "underbarrel",
-       "nombre": "MOBILE RECOIL FOREGRIP"
-      },
-      {
        "slot": "optic",
-       "nombre": "2X OPTIC"
-      },
-      {
-       "slot": "magazine",
-       "nombre": "EXTENDED MAG I"
+       "nombre": "SZ LONEWOLF HOLO"
       },
       {
        "slot": "muzzle",
-       "nombre": "FIREPOWER SUPPRESSOR"
+       "nombre": "TV MULTICAL-77"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "ROCKFALL-900 BARREL"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "30 ROUND MAG"
+      },
+      {
+       "slot": "ammunition",
+       "nombre": "12.7X55MM HIGH VELOCITY"
+      }
+     ]
+    },
+    {
+     "id": "ppsh-41-mw4",
+     "nombre": "PPSH-41",
+     "tipo": "SMG",
+     "tipo_full": "SMG",
+     "categoria": "Close range",
+     "tier": "A",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "optic",
+       "nombre": "ZLR TYPE C"
+      },
+      {
+       "slot": "muzzle",
+       "nombre": "FULL PORT COMP"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "TT BANSEOK-24N"
+      },
+      {
+       "slot": "underbarrel",
+       "nombre": "MIRE-50 TAC GRIP"
+      },
+      {
+       "slot": "stock",
+       "nombre": "MT-L5 JINHWA"
+      }
+     ]
+    },
+    {
+     "id": "x-58-nyx-mw4",
+     "nombre": "X-58 NYX",
+     "tipo": "SMG",
+     "tipo_full": "SMG",
+     "categoria": "Close range",
+     "tier": "A",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "barrel",
+       "nombre": "DOKSA 4F 305MM"
+      },
+      {
+       "slot": "underbarrel",
+       "nombre": "MIRE-50 TAC GRIP"
+      },
+      {
+       "slot": "stock",
+       "nombre": "MUGI HUL-73.M STOCK"
+      },
+      {
+       "slot": "rearGrip",
+       "nombre": "BOK-980"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "60 ROUND MAG"
+      }
+     ]
+    },
+    {
+     "id": "wz55-striga-mw4",
+     "nombre": "WZ.55 STRIGA",
+     "tipo": "SMG",
+     "tipo_full": "SMG",
+     "categoria": "Close range",
+     "tier": "A",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "muzzle",
+       "nombre": "RX-5 OVERSTRIKE"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "GW SENDER 500"
+      },
+      {
+       "slot": "stock",
+       "nombre": "WIRE STOCK"
+      },
+      {
+       "slot": "rearGrip",
+       "nombre": "MATUZEK 532-L GRIP"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "50 ROUND DRUM MAG"
+      }
+     ]
+    }
+   ]
+  },
+  "mw4Resurgence": {
+   "nombre": "Resurgence",
+   "armas": [
+    {
+     "id": "han-86-mw4",
+     "nombre": "HAN 86",
+     "tipo": "AR",
+     "tipo_full": "Assault Rifle",
+     "categoria": "Long range",
+     "tier": "META",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "optic",
+       "nombre": "LOCUS PX3 CANTED"
+      },
+      {
+       "slot": "muzzle",
+       "nombre": "FSS IS300"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "HANBIT LIGHTNING-7 465MM"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "60 ROUND DRUM"
+      },
+      {
+       "slot": "ammunition",
+       "nombre": "5.56 NATO HIGH VELOCITY"
+      }
+     ]
+    },
+    {
+     "id": "iso-nightshade-mw4",
+     "nombre": "ISO NIGHTSHADE",
+     "tipo": "SMG",
+     "tipo_full": "SMG",
+     "categoria": "Close range",
+     "tier": "META",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "muzzle",
+       "nombre": "XRK HERDER 40"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "RT OUTRIDE-X 8\""
+      },
+      {
+       "slot": "underbarrel",
+       "nombre": "FSS TAC90 GRIP"
+      },
+      {
+       "slot": "laser",
+       "nombre": "XRK CLUTCH-LS"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "50 ROUND DRUM MAG"
+      }
+     ]
+    },
+    {
+     "id": "m4-mw4",
+     "nombre": "M4",
+     "tipo": "AR",
+     "tipo_full": "Assault Rifle",
+     "categoria": "Long range",
+     "tier": "META",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "optic",
+       "nombre": "LOCUS PX3 CANTED"
+      },
+      {
+       "slot": "muzzle",
+       "nombre": "FSS IS300"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "16\" HIGHMARK BARREL"
+      },
+      {
+       "slot": "stock",
+       "nombre": "PF1 FIXED STOCK"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "60 ROUND DRUM"
+      }
+     ]
+    },
+    {
+     "id": "x-58-nyx-mw4",
+     "nombre": "X-58 NYX",
+     "tipo": "SMG",
+     "tipo_full": "SMG",
+     "categoria": "Close range",
+     "tier": "META",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "barrel",
+       "nombre": "DOKSA 4F 305MM"
+      },
+      {
+       "slot": "underbarrel",
+       "nombre": "MIRE-50 TAC GRIP"
+      },
+      {
+       "slot": "stock",
+       "nombre": "MUGI HUL-73.M STOCK"
+      },
+      {
+       "slot": "rearGrip",
+       "nombre": "BOK-980"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "60 ROUND MAG"
+      }
+     ]
+    },
+    {
+     "id": "kastov-762-mw4",
+     "nombre": "KASTOV 762",
+     "tipo": "AR",
+     "tipo_full": "Assault Rifle",
+     "categoria": "Long range",
+     "tier": "META",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "optic",
+       "nombre": "LOCUS PX3 CANTED"
+      },
+      {
+       "slot": "muzzle",
+       "nombre": "GAUGE-12 MONO"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "HAEBANG MT-414MM"
+      },
+      {
+       "slot": "stock",
+       "nombre": "HANBIT BLITZ V.9"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "45 ROUND MAG 7.62"
+      }
+     ]
+    },
+    {
+     "id": "kg-7-vulcan-mw4",
+     "nombre": "KG-7 VULCAN",
+     "tipo": "Sniper",
+     "tipo_full": "Sniper",
+     "categoria": "Sniper",
+     "tier": "META",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "muzzle",
+       "nombre": "GAUGE-12 MONO"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "HAEBANG RMT762 29\""
+      },
+      {
+       "slot": "stock",
+       "nombre": "TT G76-RP STOCK"
+      },
+      {
+       "slot": "ammunition",
+       "nombre": "7.62X54MMR HIGH VELOCITY"
+      },
+      {
+       "slot": "bolt",
+       "nombre": "KT76 LIGHT BOLT"
+      }
+     ]
+    },
+    {
+     "id": "patriot-xmr-mw4",
+     "nombre": "PATRIOT XMR",
+     "tipo": "AR",
+     "tipo_full": "Assault Rifle",
+     "categoria": "Long range",
+     "tier": "A",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "optic",
+       "nombre": "CRONEN R808"
+      },
+      {
+       "slot": "muzzle",
+       "nombre": "EXP UNDERTOW GEN. 2"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "SO 898F 19\""
+      },
+      {
+       "slot": "stock",
+       "nombre": "HANBIT B56T-L9"
+      },
+      {
+       "slot": "magazine",
+       "nombre": "50 ROUND DRUM MAG"
+      }
+     ]
+    },
+    {
+     "id": "ppsh-41-mw4",
+     "nombre": "PPSH-41",
+     "tipo": "SMG",
+     "tipo_full": "SMG",
+     "categoria": "Close range",
+     "tier": "A",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "optic",
+       "nombre": "ZLR TYPE C"
+      },
+      {
+       "slot": "muzzle",
+       "nombre": "FULL PORT COMP"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "TT BANSEOK-24N"
+      },
+      {
+       "slot": "underbarrel",
+       "nombre": "MIRE-50 TAC GRIP"
+      },
+      {
+       "slot": "stock",
+       "nombre": "MT-L5 JINHWA"
+      }
+     ]
+    },
+    {
+     "id": "finn-lmg-mw4",
+     "nombre": "FINN LMG",
+     "tipo": "LMG",
+     "tipo_full": "LMG",
+     "categoria": "Long range",
+     "tier": "A",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "optic",
+       "nombre": "SZ HELIOS HOLO"
+      },
+      {
+       "slot": "muzzle",
+       "nombre": "FSS IS300"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "TA SUSTAIN-99 20\""
+      },
+      {
+       "slot": "rearGrip",
+       "nombre": "SCHLAGER KM60-G"
+      },
+      {
+       "slot": "ammunition",
+       "nombre": "5.56 NATO HIGH VELOCITY"
+      }
+     ]
+    },
+    {
+     "id": "type-73-mw4",
+     "nombre": "TYPE 73",
+     "tipo": "LMG",
+     "tipo_full": "LMG",
+     "categoria": "Long range",
+     "tier": "A",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "optic",
+       "nombre": "SZ HELIOS HOLO"
+      },
+      {
+       "slot": "muzzle",
+       "nombre": "GAUGE-12 MONO"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "HAEBANG ET-9D 772MM"
+      },
+      {
+       "slot": "stock",
+       "nombre": "FTAC RZRO STOCK"
+      },
+      {
+       "slot": "rearGrip",
+       "nombre": "ASSAULT-L5 GRIP"
+      }
+     ]
+    },
+    {
+     "id": "rezi-12-mw4",
+     "nombre": "REZI 12",
+     "tipo": "Shotgun",
+     "tipo_full": "Shotgun",
+     "categoria": "Close range",
+     "tier": "A",
+     "nueva": false,
+     "pick_rate": null,
+     "accesorios": [
+      {
+       "slot": "muzzle",
+       "nombre": "HAEBANG BULSAE-10"
+      },
+      {
+       "slot": "barrel",
+       "nombre": "HAEBANG 635R-7"
+      },
+      {
+       "slot": "laser",
+       "nombre": "PULSE-MW LASER"
+      },
+      {
+       "slot": "stock",
+       "nombre": "NO STOCK"
+      },
+      {
+       "slot": "ammunition",
+       "nombre": "12G SLUG ROUNDS"
       }
      ]
     }
    ]
   }
- }
+ },
+ "firma_armas": "e4b130532d8ed279",
+ "sin_cambio_desde": "2026-12-21"
 }
