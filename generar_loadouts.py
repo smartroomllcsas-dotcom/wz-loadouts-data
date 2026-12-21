@@ -21,6 +21,7 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
@@ -39,12 +40,35 @@ MAX_TXT = 120                    # tope por string emitido
 MAX_ACC = 12                     # tope de accesorios por build
 DIAS_ESTANCADO = 21
 ID_OK = re.compile(r"^[a-z0-9][a-z0-9-]{0,80}$")
+FECHA_OK = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+HOST_OK = "wzstats.gg"
 NG_STATE = re.compile(r'<script id="ng-state" type="application/json">(.*?)</script>', re.S)
 
 
+class SoloWzstats(urllib.request.HTTPRedirectHandler):
+    """Solo sigue redirecciones https dentro de wzstats.gg (upstream comprometido no nos lleva a otro host)."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        u = urllib.parse.urlparse(newurl)
+        if u.scheme != "https" or u.hostname != HOST_OK:
+            raise ValueError(f"redireccion fuera de {HOST_OK}: {newurl[:MAX_TXT]}")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+OPENER = urllib.request.build_opener(SoloWzstats)
+
+
+class Esquema(Exception):
+    """El upstream no tiene la forma esperada: salida limpia con exit 2."""
+
+
 def get(url, timeout=30):
+    u = urllib.parse.urlparse(url)
+    if u.scheme != "https" or u.hostname != HOST_OK:
+        raise ValueError(f"host no permitido: {url[:MAX_TXT]}")
     req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+    with OPENER.open(req, timeout=timeout) as r:
+        if urllib.parse.urlparse(r.geturl()).hostname != HOST_OK:
+            raise ValueError("respuesta final fuera de wzstats.gg")
         data = r.read(MAX_BYTES + 1)
         if len(data) > MAX_BYTES:
             raise ValueError(f"respuesta >{MAX_BYTES} bytes: {url}")
@@ -53,7 +77,13 @@ def get(url, timeout=30):
 
 def ng_state(html):
     m = NG_STATE.search(html)
-    return json.loads(m.group(1)) if m else None
+    if not m:
+        return None
+    try:
+        d = json.loads(m.group(1))
+    except ValueError:
+        return None
+    return d if isinstance(d, dict) else None
 
 
 def txt(v):
@@ -83,11 +113,33 @@ def builds_de(arma_id):
 
 
 def firma_armas(modos):
-    nombres = {k: [a["nombre"] for a in m["armas"]] for k, m in sorted(modos.items())}
-    return hashlib.sha256(json.dumps(nombres, ensure_ascii=False).encode()).hexdigest()[:16]
+    ids = [[k, [a["id"] for a in m["armas"]]] for k, m in sorted(modos.items())]
+    return hashlib.sha256(json.dumps(ids, ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def fecha_valida(v, hoy):
+    """YYYY-MM-DD real y no futura; si no, None."""
+    if not (isinstance(v, str) and FECHA_OK.match(v)):
+        return None
+    try:
+        datetime.fromisoformat(v)
+    except ValueError:
+        return None
+    return v if v <= hoy else None
 
 
 def main():
+    try:
+        return generar()
+    except Esquema as e:
+        print(f"ERROR: {e} (cambio de esquema)")
+        return 2
+    except (ValueError, TypeError, AttributeError, KeyError) as e:
+        print(f"ERROR: datos upstream malformados ({type(e).__name__}: {str(e)[:MAX_TXT]})")
+        return 2
+
+
+def generar():
     salida = sys.argv[1] if len(sys.argv) > 1 else "loadouts.json"
     anterior = sys.argv[2] if len(sys.argv) > 2 else "loadouts.json"
 
@@ -106,9 +158,11 @@ def main():
     armas = {}
     for s in stores:
         for w in s["weapons"]:
-            if isinstance(w, dict) and isinstance(w.get("id"), str):
+            if isinstance(w, dict) and isinstance(w.get("id"), str) and ID_OK.match(w["id"]):
                 armas.setdefault(w["id"], w)
-    actualizado = max((s["wzStatsTierList"].get("updatedAt") or "" for s in stores), default="") or None
+    fechas = [s["wzStatsTierList"].get("updatedAt") for s in stores]
+    fechas = [f[:40] for f in fechas if isinstance(f, str) and f]
+    actualizado = max(fechas) if fechas else None
 
     data = {
         "generado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -125,11 +179,14 @@ def main():
             return 2
         lista = []
         for tier in TIERS_INCLUIDOS:
-            for wid in tiers.get(tier, []):
+            ids_tier = tiers.get(tier, [])
+            if not isinstance(ids_tier, list):
+                raise Esquema(f"tier {tier} de {modo_key} no es lista")
+            for wid in ids_tier:
                 if len(lista) >= MAX_ARMAS_POR_MODO:
                     break
-                w = armas.get(wid)
-                if not w or not ID_OK.match(w["id"]):
+                w = armas.get(wid) if isinstance(wid, str) else None
+                if not w:
                     continue
                 try:
                     acc = builds_de(w["id"])
@@ -165,9 +222,10 @@ def main():
     desde = hoy
     if os.path.exists(anterior):
         try:
-            prev = json.load(open(anterior, encoding="utf-8"))
-            if prev.get("firma_armas") == firma and isinstance(prev.get("sin_cambio_desde"), str):
-                desde = prev["sin_cambio_desde"]
+            with open(anterior, encoding="utf-8") as f:
+                prev = json.load(f)
+            if isinstance(prev, dict) and prev.get("firma_armas") == firma:
+                desde = fecha_valida(prev.get("sin_cambio_desde"), hoy) or hoy
         except (OSError, ValueError):
             pass
     data["firma_armas"] = firma
