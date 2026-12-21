@@ -1,30 +1,45 @@
 """Genera loadouts.json con la meta semanal de Warzone desde wzstats.gg.
 
-Fuentes (verificadas 2026-10-24, sin auth):
-  1. https://wzstats.gg/  -> <script id="ng-state"> JSON -> tier list + 270 armas
-  2. https://app.wzstats.gg/v3/bor/builds/{weaponId}/ -> builds con 5 accesorios
+Fuentes (verificadas 2026-12-20, sin auth):
+  1. https://wzstats.gg/  -> <script id="ng-state"> JSON -> varias "store:weapons-and-tier-lists-*"
+     con tier list por modo + armas. Desde Season 1 (integracion MW4) la meta de Warzone vive
+     en los modos "mw4" (Battle Royale) y "mw4Resurgence"; los modos de la era BO7
+     (blackOpsRoyale, rankedResurgence, ironGauntlet) quedaron congelados en octubre.
+  2. https://wzstats.gg/best-loadouts/{weaponId} -> ng-state con los builds del arma.
+     Los builds de Warzone vienen con type "wz2"; los accesorios son claves por slot
+     (optic, barrel, muzzle...) con {"slot", "name"}. El endpoint viejo
+     app.wzstats.gg/v3/bor/builds/ devuelve [] para armas MW4.
 
-Uso: python generar_loadouts.py [salida.json]
-Sale 0 si todo bien; 2 si el esquema de wzstats cambio (NO sobreescribe el json previo).
+Uso: python generar_loadouts.py [salida.json] [json_anterior]
+Sale 0 si todo bien; 2 si el esquema de wzstats cambio; 3 si la lista de armas lleva
+>= DIAS_ESTANCADO dias identica (meta congelada: probable modo equivocado). En 2 y 3 NO se
+escribe la salida, asi el sitio sigue con el json previo y el cron avisa.
 """
+import hashlib
 import json
+import os
 import re
 import sys
 import time
 import urllib.request
 from datetime import datetime, timezone
 
-UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) wzcontrol-loadouts/1.0"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) wzcontrol-loadouts/1.1"}
 MODOS = {
-    "blackOpsRoyale": "Battle Royale",
-    "rankedResurgence": "Resurgence Ranked",
-    "ironGauntlet": "Iron Gauntlet",
+    "mw4": "Battle Royale",
+    "mw4Resurgence": "Resurgence",
 }
+BUILD_TYPES = ("wz2",)           # tipo que wzstats usa para builds de Warzone
+SLOTS_ORDEN = ("optic", "muzzle", "barrel", "underbarrel", "laser", "stock", "rearGrip",
+               "magazine", "ammunition", "apex", "fireMods", "comb", "trigger")
 MAX_ARMAS_POR_MODO = 15          # META + A hasta este tope
 TIERS_INCLUIDOS = ("META", "A")
 MAX_BYTES = 8 * 1024 * 1024      # tope por respuesta (defensa upstream comprometido)
 MAX_TXT = 120                    # tope por string emitido
 MAX_ACC = 12                     # tope de accesorios por build
+DIAS_ESTANCADO = 21
+ID_OK = re.compile(r"^[a-z0-9][a-z0-9-]{0,80}$")
+NG_STATE = re.compile(r'<script id="ng-state" type="application/json">(.*?)</script>', re.S)
 
 
 def get(url, timeout=30):
@@ -36,43 +51,76 @@ def get(url, timeout=30):
         return data.decode("utf-8", "replace")
 
 
+def ng_state(html):
+    m = NG_STATE.search(html)
+    return json.loads(m.group(1)) if m else None
+
+
 def txt(v):
     """Solo strings acotados; cualquier otra cosa -> None."""
     return v[:MAX_TXT] if isinstance(v, str) else None
 
 
+def builds_de(arma_id):
+    """Primer build de Warzone publicado en la pagina del arma, como lista de accesorios."""
+    state = ng_state(get(f"https://wzstats.gg/best-loadouts/{arma_id}"))
+    if not state:
+        raise ValueError("pagina de arma sin ng-state")
+    for v in state.values():
+        b = v.get("b") if isinstance(v, dict) else None
+        if not (isinstance(b, dict) and isinstance(b.get("builds"), list)):
+            continue
+        for build in b["builds"]:
+            if not isinstance(build, dict) or build.get("type") not in BUILD_TYPES:
+                continue
+            slots = [k for k, a in build.items() if isinstance(a, dict) and a.get("slot") and a.get("name")]
+            slots.sort(key=lambda s: SLOTS_ORDEN.index(s) if s in SLOTS_ORDEN else len(SLOTS_ORDEN))
+            acc = [{"slot": txt(s), "nombre": txt(build[s]["name"])} for s in slots[:MAX_ACC]]
+            acc = [a for a in acc if a["nombre"]]
+            if acc:
+                return acc
+    return []
+
+
+def firma_armas(modos):
+    nombres = {k: [a["nombre"] for a in m["armas"]] for k, m in sorted(modos.items())}
+    return hashlib.sha256(json.dumps(nombres, ensure_ascii=False).encode()).hexdigest()[:16]
+
+
 def main():
     salida = sys.argv[1] if len(sys.argv) > 1 else "loadouts.json"
+    anterior = sys.argv[2] if len(sys.argv) > 2 else "loadouts.json"
 
-    html = get("https://wzstats.gg/")
-    m = re.search(r'<script id="ng-state" type="application/json">(.*?)</script>', html, re.S)
-    if not m:
+    state = ng_state(get("https://wzstats.gg/"))
+    if not state:
         print("ERROR: no se encontro ng-state en wzstats.gg (cambio de esquema)")
         return 2
-    state = json.loads(m.group(1))
 
-    store = None
-    for k, v in state.items():
-        if isinstance(v, dict) and "wzStatsTierList" in v and "weapons" in v:
-            store = v
-            break
-    if not store:
+    stores = [v for v in state.values()
+              if isinstance(v, dict) and isinstance(v.get("wzStatsTierList"), dict)
+              and isinstance(v.get("weapons"), list)]
+    if not stores:
         print("ERROR: ng-state sin wzStatsTierList/weapons (cambio de esquema)")
         return 2
 
-    armas = {w["id"]: w for w in store["weapons"]}
-    tierlist = store["wzStatsTierList"]
+    armas = {}
+    for s in stores:
+        for w in s["weapons"]:
+            if isinstance(w, dict) and isinstance(w.get("id"), str):
+                armas.setdefault(w["id"], w)
+    actualizado = max((s["wzStatsTierList"].get("updatedAt") or "" for s in stores), default="") or None
 
     data = {
         "generado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "fuente": "wzstats.gg",
-        "actualizado_fuente": tierlist.get("updatedAt"),
+        "actualizado_fuente": actualizado,
         "modos": {},
     }
 
     for modo_key, modo_nombre in MODOS.items():
-        tiers = tierlist.get(modo_key)
-        if not isinstance(tiers, dict):
+        tiers = next((s["wzStatsTierList"][modo_key] for s in stores
+                      if isinstance(s["wzStatsTierList"].get(modo_key), dict)), None)
+        if tiers is None:
             print(f"ERROR: modo {modo_key} ausente en tier list (cambio de esquema)")
             return 2
         lista = []
@@ -81,27 +129,21 @@ def main():
                 if len(lista) >= MAX_ARMAS_POR_MODO:
                     break
                 w = armas.get(wid)
-                if not w:
+                if not w or not ID_OK.match(w["id"]):
                     continue
                 try:
-                    builds = json.loads(get(f"https://app.wzstats.gg/v3/bor/builds/{w['id']}/"))
+                    acc = builds_de(w["id"])
                 except Exception as e:
                     print(f"  aviso: builds de {w.get('name')} fallo ({e}); se omite")
                     continue
-                time.sleep(1.2)  # cortesia
-                build = builds[0] if builds else None
-                raw_acc = (build.get("attachments") if isinstance(build, dict) else []) or []
-                acc = [
-                    {"slot": txt(a.get("slot")), "nombre": txt(a.get("name"))}
-                    for a in raw_acc[:MAX_ACC]
-                    if isinstance(a, dict) and txt(a.get("name"))
-                ]
+                finally:
+                    time.sleep(1.2)  # cortesia
                 if not acc:
-                    continue  # sin build publicado: no sirve como loadout
-                t = w.get("type") or {}
+                    continue  # sin build de Warzone publicado: no sirve como loadout
+                t = w.get("type") if isinstance(w.get("type"), dict) else {}
                 pr = w.get("pickRate")
                 lista.append({
-                    "id": txt(str(w["id"])),
+                    "id": txt(w["id"]),
                     "nombre": txt(w.get("name")),
                     "tipo": txt(t.get("name")),
                     "tipo_full": txt(t.get("fullName")),
@@ -116,6 +158,24 @@ def main():
             print(f"ERROR: 0 armas resueltas para {modo_key}")
             return 2
         data["modos"][modo_key] = {"nombre": modo_nombre, "armas": lista}
+
+    # Guardia anti-meta-congelada: si la lista no cambia en DIAS_ESTANCADO dias, algo apunta mal.
+    firma = firma_armas(data["modos"])
+    hoy = data["generado"][:10]
+    desde = hoy
+    if os.path.exists(anterior):
+        try:
+            prev = json.load(open(anterior, encoding="utf-8"))
+            if prev.get("firma_armas") == firma and isinstance(prev.get("sin_cambio_desde"), str):
+                desde = prev["sin_cambio_desde"]
+        except (OSError, ValueError):
+            pass
+    data["firma_armas"] = firma
+    data["sin_cambio_desde"] = desde
+    dias = (datetime.fromisoformat(hoy) - datetime.fromisoformat(desde)).days
+    if dias >= DIAS_ESTANCADO:
+        print(f"ERROR: la lista de armas lleva {dias} dias identica (desde {desde}); revisar modos de wzstats")
+        return 3
 
     with open(salida, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
